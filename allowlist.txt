@@ -75,6 +75,7 @@
 @@||appsbackup-pa.googleapis.com^
 @@||appspot-preview.l.google.com^
 @@||apt.sonarr.tv^
+@@||argotunnel.com^$important
 @@||artifactory.appodeal.com^
 @@||aspnetcdn.com^
 @@||assets.activity.windows.com^$important
