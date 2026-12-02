@@ -99,6 +99,7 @@
 @@||buyad.bi-xenon.cn^
 @@||c.s-microsoft.com^
 @@||captcha.su.baidu.com^
+@@||captcha-delivery.com^$important
 @@||casalemedia.com^$important
 @@||cc.rs6.net^$important
 @@||cdn-us-east.velaro.com^$important
