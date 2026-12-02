@@ -59,6 +59,7 @@
 @@||api.radarr.video^
 @@||api.rlje.net^
 @@||api.sonarr.video^
+@@||api.tickpick.com^$important
 @@||api.usbank.com^
 @@||app-advertise.zhihuishu.com^
 @@||app-api.ted.com^
