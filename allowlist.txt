@@ -329,6 +329,7 @@
 @@||mygolfspy-newsletter.lpages.co^$client=''CJ - Desktop''
 @@||nanorep.com^
 @@||neo4j.com^
+@@||netsuite.com^$important
 @@||newad.mail.wo.cn^
 @@||nextround.sjv.io^$important
 @@||nexusrules.officeapps.live.com^
