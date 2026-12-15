@@ -178,6 +178,7 @@
 @@||def-vef.xboxlive.com^
 @@||delivery.vidible.tv^
 @@||dev.virtualearth.net^
+@@||dev.to^$important
 @@||device.auth.xboxlive.com^
 @@||discover.app.link^$important
 @@||disney.demdex.net^$important
