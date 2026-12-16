@@ -477,6 +477,7 @@
 @@||uapi.production-public.tubi.io^$important
 @@||ui.skype.com^
 @@||ui2.awin.com^$important
+@@||unagi.amazon.com^
 @@||url1467.faxonfirearms.com^$important
 @@||url3127.nuggmd.com^$important
 @@||url3579.messages.lhmailer.com^$important
