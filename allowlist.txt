@@ -209,6 +209,7 @@
 @@||events.release.narrativ.com^$important
 @@||experian.app.link^$important
 @@||feed.adrelayer.com^
+@@||fls-na.amazon.com^$important
 @@||fonts.gstatic.com^
 @@||forum.notebookreview.com^
 @@||forums.sonarr.tv^
